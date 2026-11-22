@@ -1,25 +1,24 @@
 
 { 
   "Monday": [
- { "time": "Day Off", "game": "—", "note": "No stream today!" }
+ { "time": "Day off", "game": "—", "note": "No stream today!" }
   ],
   "Tuesday": [
- { "time": "Day Off", "game": "—", "note": "No stream today!" }
+ { "time": "10:00 AM", "game": "Destiny 2", "note": "With a twist" }
 ],
   "Wednesday": [
-   { "time": "2:00 PM", "game": "Modded Minecraft", "note": "server: NebulaMC" }
+ { "time": "10:00 AM", "game": "Overwatch", "note": "" }
   ],
   "Thursday": [
-   { "time": "12:45 AM", "game": "Overwatch", "note": "comp" }
+   { "time": "2:00 PM", "game": "—", "note": "No stream today" }
   ],
   "Friday": [
-   { "time": "Day Off", "game": "—", "note": "No stream today!" }
-
+ { "time": "Day off", "game": "—", "note": "No stream today!" }
   ],
   "Saturday": [
-  { "time": "2:00 PM", "game": "Destiny 2", "note": "Dungeon Race" }    
+  { "time": "Day off", "game": "—", "note": "No stream today" }    
   ],
   "Sunday": [
-  { "time": "Day Off", "game": "—", "note": "No stream today!" }
+  { "time": "10:00 AM", "game": "gacha games", "note": "Starting with Arknights Endfield and going from there" }
   ]
 }
