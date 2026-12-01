@@ -4,7 +4,7 @@
  { "time": "Day off", "game": "—", "note": "No stream today!" }
   ],
   "Tuesday": [
- { "time": "10:00 AM", "game": "Destiny 2 and gta 5", "note": "With a twist for Destiny 2" }
+ { "time": "1:00 PM", "game": "Programming", "note": "" }
 ],
   "Wednesday": [
  { "time": "Day off", "game": "—", "note": "No stream today!" }
@@ -13,10 +13,10 @@
    { "time": "10:30 AM", "game": "Warhammer 3", "note": "No stream today" }
   ],
   "Friday": [
- { "time": "Day off", "game": "—", "note": "No stream today!" }
+ { "time": "10:00 AM", "game": "Destiny 2", "note": "With a twist!" }
   ],
   "Saturday": [
-  { "time": "Day off", "game": "—", "note": "No stream today" }    
+  { "time": "Day off", "game": "—", "note": "No stream today" }
   ],
   "Sunday": [
   { "time": "10:00 AM", "game": "gacha games", "note": "Starting with Arknights Endfield and going from there" }
