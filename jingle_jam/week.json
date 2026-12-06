@@ -4,19 +4,19 @@
  { "time": "Day off", "game": "—", "note": "No stream today!" }
   ],
   "Tuesday": [
- { "time": "Day off", "game": "—", "note": "No stream today!" }
+ { "time": "1:00 PM", "game": "Overwatch", "note": "New season!" }
 ],
   "Wednesday": [
  { "time": "Day off", "game": "—", "note": "No stream today!" }
   ],
   "Thursday": [
-   { "time": "11:00 AM", "game": "Overwatch", "note": "Program testing" }
+   { "time": "10:00 AM", "game": "Overwatch", "note": "Program testing" }
   ],
   "Friday": [
- { "time": "10:00 AM", "game": "Destiny 2", "note": "With a twist!" }
+ { "time": "Day off", "game": "—", "note": "No stream today!" }
   ],
   "Saturday": [
-  { "time": "Day off", "game": "—", "note": "No stream today" }
+  { "time": "10:00 AM", "game": "Destiny 2", "note": "random loadouts per mission" }
   ],
   "Sunday": [
   { "time": "10:00 AM", "game": "gacha games", "note": "Starting with Arknights Endfield and going from there" }
